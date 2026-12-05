@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Mac to iPhone SC</string>
+	<key>CFBundleExecutable</key>
+	<string>MacToiPhone</string>
+	<key>CFBundleIdentifier</key>
+	<string>dev.openair.mactoiphone</string>
+	<key>CFBundleName</key>
+	<string>Mac to iPhone SC</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSUIElement</key>
+	<false/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>Experimental receiver built from independently developed code. AudioSync source remains separate.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Streams Mac audio to your iPhone on the same local network.</string>
+	<key>NSScreenCaptureDescription</key>
+	<string>Captures Mac system audio to stream to an iPhone receiver on your local network.</string>
+</dict>
+</plist>

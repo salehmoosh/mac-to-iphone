@@ -32,4 +32,8 @@ No recordings, pairing files, user preferences, passwords, credentials, binaries
 - `Resources/`: local Python receiver and static app metadata.
 - `build.sh`: reproducible local build.
 
-Source is kept private; no public distribution license is granted here. Any future public release should review applicable third-party licensing and attribution first.
+No distribution license is granted here. Third-party dependencies retain their own licenses.
+
+## Optional ScreenCaptureKit fallback (v0.4)
+
+Run `./ScreenCaptureKit/build.sh` and open `ScreenCaptureKit/build/Mac to iPhone SC.app`. This version uses ScreenCaptureKit for system audio, discards screen frames, and requires the broader Screen & System Audio Recording permission. Its Mac playback toggle changes system output mute and attempts to restore the previous state when stopped. Use only one sender at a time. The fallback shares the same local Python receiver with the main app; no AudioSync executable or pairing data is required.

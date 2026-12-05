@@ -11,3 +11,13 @@
 /Resources/*
 !/Resources/receiver.py
 !/Resources/Info.plist
+
+!/ScreenCaptureKit/
+/ScreenCaptureKit/*
+!/ScreenCaptureKit/build.sh
+!/ScreenCaptureKit/Info.plist
+!/ScreenCaptureKit/Sources/
+/ScreenCaptureKit/Sources/*
+!/ScreenCaptureKit/Sources/MacToiPhone.swift
+!/ScreenCaptureKit/Sources/NativeCapture.swift
+!/ScreenCaptureKit/Sources/MacOutputMute.swift
