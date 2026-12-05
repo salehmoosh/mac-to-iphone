@@ -1,0 +1,13 @@
+# Deny accidental additions by default; allow only reviewed project source.
+/*
+!/.gitignore
+!/README.md
+!/build.sh
+!/Sources/
+/Sources/*
+!/Sources/MacToiPhone.swift
+!/Sources/AudioOnlyCapture.swift
+!/Resources/
+/Resources/*
+!/Resources/receiver.py
+!/Resources/Info.plist
